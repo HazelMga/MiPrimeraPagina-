@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UFT-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi primera pagina web</title>
+</head>
+
+<body style="background-color:#A1D2E6;">
+
+<h1 style="color:#27404F;" >Mi nombre es Hazel Nicolas
+</h1>
+<p style="front-family: Arial;" >Este es mi primer sitio web </p>
+
+<h2 style="text-align: center;">Datos sobre mi</h2>
+<p style="color:white; front-zide: 20px; text align: center;"> Tengo 17 años y me gustan los autos</p>
+
+<h3>Mas informacion</h3>
+
+<ul>
+
+<li> Me gusta la musica </li>
+<li> Me gustan los autos </li>
+
+</ul>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/V4BFGSZ_1ls?si=_cSej36fj9sM5pn3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/artist/4LLpKhyESsyAXpc4laK94U?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+</body>
+</html>
